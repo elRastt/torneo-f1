@@ -1,0 +1,49 @@
+index.html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Torneo F1 - Competencia Online</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #0d0d0d;
+            color: #fff;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: #e10600;
+            padding: 1rem;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+        section {
+            margin: 2rem;
+        }
+        button {
+            background: #e10600;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #ff2a2a;
+        }
+    </style>
+</head>
+<body>
+    <header>Torneo F1</header>
+    <section>
+        <h1>Bienvenido al torneo oficial de Fórmula 1</h1>
+        <p>Compite con otros jugadores, demuestra tus habilidades y disfruta la emoción de la velocidad.</p>
+        <button>Registrarte</button>
+    </section>
+</body>
+</html>
+primera versión del sitio
